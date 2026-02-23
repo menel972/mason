@@ -1,1 +1,1 @@
-{"bricks":{"layers":{"path":"./layers"}}}
+{"bricks":{"feature":{"git":{"url":"https://github.com/menel972/mason","path":"bricks/feature","ref":"5cfa006227ef3f4bd0f548cb300ed588e39aa042"}},"layers":{"git":{"url":"https://github.com/menel972/mason","path":"bricks/layers","ref":"5cfa006227ef3f4bd0f548cb300ed588e39aa042"}}}}
