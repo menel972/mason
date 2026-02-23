@@ -1,9 +1,9 @@
 bricks:
-  feature:
-    git:
-      url: "https://github.com/menel972/mason"
-      path: bricks/feature
   layers:
     git:
       url: "https://github.com/menel972/mason"
       path: bricks/layers
+  feature:
+    git:
+      url: "https://github.com/menel972/mason"
+      path: bricks/feature
